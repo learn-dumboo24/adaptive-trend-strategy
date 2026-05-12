@@ -1,0 +1,30 @@
+{
+  "strategy_name": "HybridGateStrategy",
+  "params": {
+    "roi": {
+      "0": 0.05
+    },
+    "stoploss": {
+      "stoploss": -0.03
+    },
+    "trailing": {
+      "trailing_stop": false,
+      "trailing_stop_positive": null,
+      "trailing_stop_positive_offset": 0.0,
+      "trailing_only_offset_is_reached": false
+    },
+    "max_open_trades": {
+      "max_open_trades": 4
+    },
+    "buy": {
+      "adx_min": 29,
+      "agent_min": 9,
+      "buy_rsi_max": 65,
+      "buy_rsi_min": 37,
+      "mtf_score_min": 2,
+      "vol_ratio_min": 1.55
+    }
+  },
+  "ft_stratparam_v": 1,
+  "export_time": "2026-05-02 13:57:41.359775+00:00"
+}
